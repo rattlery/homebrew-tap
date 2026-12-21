@@ -1,11 +1,46 @@
-# Homebrew tap for rtly
+<!-- markdownlint-disable MD033 -- centred header needs inline HTML -->
+<h1 align="center">
+  <img src=".github/logo.svg" width="72" alt="Rattlery"><br>
+  homebrew-tap
+</h1>
 
-[rtly](https://github.com/rattlery/rtly) is the package manager for Rattle, like pip, uv or cargo.
+<p align="center">The Homebrew tap for rtly, the package manager for Rattle, like pip, uv or cargo.</p>
+
+<p align="center">
+  <a href="https://github.com/rattlery/homebrew-tap/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/rattlery/homebrew-tap/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="https://github.com/rattlery/rtly/releases"><img alt="Release" src="https://img.shields.io/github/v/release/rattlery/rtly?style=flat&label=rtly"></a>
+  <a href="LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-Apache--2.0-blue?style=flat"></a>
+  <a href="https://rattlery.dev"><img alt="rattlery.dev" src="https://img.shields.io/badge/rattlery.dev-open-15231D?style=flat"></a>
+</p>
+
+This tap installs [rtly](https://github.com/rattlery/rtly) with one command. rtly installs, updates and verifies Rattle packages from [Rattlery](https://rattlery.dev), checks every download against a signed public log, and publishes your own.
+
+## Install
 
 ```sh
 brew install rattlery/tap/rtly
+rtly --version
 ```
 
-macOS (Apple silicon) and Linux (x86-64, arm64) are supported. Intel Macs are not.
+That adds the tap `rattlery/tap` for you. To add it first, run `brew tap rattlery/tap`.
 
-[Install guide](https://rattlery.dev/install) · Apache-2.0
+Update with `brew update && brew upgrade rtly`. Remove with `brew uninstall rtly && brew untap rattlery/tap`.
+
+## Supported platforms
+
+- macOS on Apple silicon (arm64). Intel Macs are not supported.
+- Linux on x86-64 and arm64.
+
+On any other platform, including Windows, use the install script at [rattlery.dev/install](https://rattlery.dev/install).
+
+## First steps
+
+```sh
+rtly init                 # set up the current project
+rtly add <owner/name>     # add a package, lock it and install it
+rtly publish              # sign and publish your own package
+```
+
+[Install guide](https://rattlery.dev/install) · [rtly](https://github.com/rattlery/rtly) · [Security policy](.github/SECURITY.md)
+
+Licensed under Apache-2.0.
