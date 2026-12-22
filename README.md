@@ -28,10 +28,7 @@ Update with `brew update && brew upgrade rtly`. Remove with `brew uninstall rtly
 
 ## Supported platforms
 
-- macOS on Apple silicon (arm64). Intel Macs are not supported.
-- Linux on x86-64 and arm64.
-
-On any other platform, including Windows, use the install script at [rattlery.dev/install](https://rattlery.dev/install).
+The formula covers Apple silicon macOS and Linux on x86-64 and arm64. On Windows, use the install script at [rattlery.dev/install](https://rattlery.dev/install).
 
 ## First steps
 
