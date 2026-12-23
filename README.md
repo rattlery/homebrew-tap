@@ -33,10 +33,10 @@ The formula covers Apple silicon macOS and Linux on x86-64 and arm64. On Windows
 ## First steps
 
 ```sh
-rtly add <owner/name>     # add a package, lock it and install it
-rtly update               # move to newer versions
-rtly audit                # find yanked, deprecated and advised versions
-rtly init --ci            # set up publishing your own package from CI
+rtly add github.com/<owner>/<name>  # add a package, lock it and install it
+rtly update                         # move to newer versions
+rtly audit                          # find yanked, deprecated and advised versions
+rtly init --ci                      # set up publishing your own package from CI
 ```
 
 [Install guide](https://rattlery.dev/install) · [rtly](https://github.com/rattlery/rtly) · [Security policy](.github/SECURITY.md)
