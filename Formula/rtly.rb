@@ -5,13 +5,13 @@
 class Rtly < Formula
   desc "Package manager for Rattle, like pip, uv or cargo"
   homepage "https://rattlery.dev"
-  version "0.14.0"
+  version "0.15.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rattlery/rtly/releases/download/v0.14.0/rtly_darwin_arm64.tar.gz"
-      sha256 "3924122d58ecd7a055d3d33db8d91175a39cdbd27ba7e57a93266e1ad65b688d"
+      url "https://github.com/rattlery/rtly/releases/download/v0.15.0/rtly_darwin_arm64.tar.gz"
+      sha256 "a891e7b7643893b72e46e7ccbd401f71472b0514ac827955020e7ea9e12a01de"
 
       define_method(:install) do
         bin.install "rtly"
@@ -21,15 +21,15 @@ class Rtly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rattlery/rtly/releases/download/v0.14.0/rtly_linux_amd64.tar.gz"
-      sha256 "e9e70353a69ed062987094167837264eead17cde74c322036aee956be45fca9c"
+      url "https://github.com/rattlery/rtly/releases/download/v0.15.0/rtly_linux_amd64.tar.gz"
+      sha256 "b6199d3a0134db1ba5d648993f2da7c74ff80d8ecded72bc81c57f585806c03b"
       define_method(:install) do
         bin.install "rtly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rattlery/rtly/releases/download/v0.14.0/rtly_linux_arm64.tar.gz"
-      sha256 "a89160e4f78a749b11a5b6f5f76fe6a680dc4f117e83287f82dac4269081f245"
+      url "https://github.com/rattlery/rtly/releases/download/v0.15.0/rtly_linux_arm64.tar.gz"
+      sha256 "aad798b9ec23490e5f7976d5ae88b1d19eb460252b454248a7c490541a814e37"
       define_method(:install) do
         bin.install "rtly"
       end
