@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://github.com/rattlery/homebrew-tap/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/rattlery/homebrew-tap/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/rattlery/homebrew-tap"><img alt="OpenSSF Scorecard" src="https://img.shields.io/ossf-scorecard/github.com/rattlery/homebrew-tap?style=flat&label=OpenSSF%20Scorecard"></a>
   <a href="https://github.com/rattlery/rtly/releases"><img alt="Release" src="https://img.shields.io/github/v/release/rattlery/rtly?style=flat&label=rtly"></a>
   <a href="LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-Apache--2.0-blue?style=flat"></a>
-  <a href="https://rattlery.dev"><img alt="rattlery.dev" src="https://img.shields.io/badge/rattlery.dev-open-15231D?style=flat"></a>
 </p>
 
 This tap installs [rtly](https://github.com/rattlery/rtly) with one command. rtly installs, updates and verifies Rattle packages from [Rattlery](https://rattlery.dev), checks every download against a signed public log, and publishes your own.
