@@ -5,21 +5,21 @@
 class Rtly < Formula
   desc "Package manager for Rattle, like pip, uv or cargo"
   homepage "https://rattlery.dev"
-  version "0.21.0"
+  version "0.22.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rattlery/rtly/releases/download/v0.21.0/rtly_darwin_amd64.tar.gz"
-      sha256 "807c4b577c473263d86dba050e620212ce552876e9e587056b26d04bfcf18e94"
+      url "https://github.com/rattlery/rtly/releases/download/v0.22.0/rtly_darwin_amd64.tar.gz"
+      sha256 "f21b7833694ecae0341755fa029e58e59fcdcb1d20ef838a1ff0a2eedab6f044"
 
       define_method(:install) do
         bin.install "rtly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rattlery/rtly/releases/download/v0.21.0/rtly_darwin_arm64.tar.gz"
-      sha256 "41e0e21fd71510000f55a1b6afbc36a1e7cc1d7a7971293c784279ad93f37d6c"
+      url "https://github.com/rattlery/rtly/releases/download/v0.22.0/rtly_darwin_arm64.tar.gz"
+      sha256 "0701d624e5b80fc99e529958a7a3a1accd26ddbd25b49a746e09a7c2ed961302"
 
       define_method(:install) do
         bin.install "rtly"
@@ -29,15 +29,15 @@ class Rtly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rattlery/rtly/releases/download/v0.21.0/rtly_linux_amd64.tar.gz"
-      sha256 "52997047288ee35c7fbd7340408c9b54ab00e9046219b45f72725c5ff6e63f8c"
+      url "https://github.com/rattlery/rtly/releases/download/v0.22.0/rtly_linux_amd64.tar.gz"
+      sha256 "afd1e66e57ee9753d8da75f33e015bf217eab379675322e3e60733edb40219ea"
       define_method(:install) do
         bin.install "rtly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rattlery/rtly/releases/download/v0.21.0/rtly_linux_arm64.tar.gz"
-      sha256 "05257c8bc2e803f9afbed879477e0bcaa26cd0a4e090f4dee7a61f1e171d167b"
+      url "https://github.com/rattlery/rtly/releases/download/v0.22.0/rtly_linux_arm64.tar.gz"
+      sha256 "b851368527f198ef4799e6f946f8fde0931d3b4dd1b03e377688679f77aa3dcf"
       define_method(:install) do
         bin.install "rtly"
       end
