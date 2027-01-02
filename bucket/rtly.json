@@ -1,16 +1,16 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "description": "Package manager for Rattle, like pip, uv or cargo",
   "homepage": "https://rattlery.dev",
   "license": "Apache-2.0",
   "architecture": {
     "arm64": {
-      "url": "https://github.com/rattlery/rtly/releases/download/v0.24.0/rtly_windows_arm64.zip",
-      "hash": "cd9234eff0d79192d113d6446b96aee90da1900275e94b97bd2eccaf2a998a34"
+      "url": "https://github.com/rattlery/rtly/releases/download/v0.25.0/rtly_windows_arm64.zip",
+      "hash": "f5464882d9aecda624ced0892e234f032873fee90b148d6a9ce4f1477b4a80da"
     },
     "64bit": {
-      "url": "https://github.com/rattlery/rtly/releases/download/v0.24.0/rtly_windows_amd64.zip",
-      "hash": "6a02e0f225d702893d17224c239c5941b066be34a752334d4db6c4ba581f46c7"
+      "url": "https://github.com/rattlery/rtly/releases/download/v0.25.0/rtly_windows_amd64.zip",
+      "hash": "08265f965a5b298bf89f46326758635d9cff8ded2c9ec0e914d6a2616d0dfc2e"
     }
   },
   "bin": "rtly.exe"
